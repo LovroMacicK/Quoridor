@@ -1,0 +1,96 @@
+
+game-assets.png
+size: 2048, 2048
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+board_
+  rotate: false
+  xy: 979, 155
+  size: 105, 5
+  orig: 105, 5
+  offset: 0, 0
+  index: -1
+board_back
+  rotate: false
+  xy: 94, 139
+  size: 105, 5
+  orig: 105, 5
+  offset: 0, 0
+  index: -1
+boardl
+  rotate: false
+  xy: 1778, 1839
+  size: 5, 105
+  orig: 5, 105
+  offset: 0, 0
+  index: -1
+boardlback
+  rotate: false
+  xy: 1778, 1732
+  size: 5, 105
+  orig: 5, 105
+  offset: 0, 0
+  index: -1
+cell
+  rotate: false
+  xy: 1778, 1946
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+green
+  rotate: false
+  xy: 2, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+pawn1
+  rotate: false
+  xy: 979, 162
+  size: 959, 959
+  orig: 959, 959
+  offset: 0, 0
+  index: -1
+pawn2
+  rotate: false
+  xy: 2, 146
+  size: 975, 975
+  orig: 975, 975
+  offset: 0, 0
+  index: -1
+slot
+  rotate: false
+  xy: 2, 54
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+wood_particle
+  rotate: false
+  xy: 2, 1123
+  size: 1774, 887
+  orig: 1774, 887
+  offset: 0, 0
+  index: -1
+yellow
+  rotate: false
+  xy: 1844, 1960
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+
+game-assets2.png
+size: 1024, 1024
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+background
+  rotate: false
+  xy: 2, 2
+  size: 710, 710
+  orig: 710, 710
+  offset: 0, 0
+  index: -1

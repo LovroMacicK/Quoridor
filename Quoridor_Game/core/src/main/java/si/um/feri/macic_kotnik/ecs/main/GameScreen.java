@@ -14,6 +14,7 @@ import com.badlogic.gdx.utils.viewport.Viewport;
 import si.um.feri.macic_kotnik.ecs.assets.AssetDescriptors;
 import si.um.feri.macic_kotnik.ecs.components.CollisionComponent;
 import si.um.feri.macic_kotnik.ecs.config.GameConfig;
+import si.um.feri.macic_kotnik.ecs.systems.CellClickDetectionSystem;
 import si.um.feri.macic_kotnik.ecs.systems.GridSystem;
 import si.um.feri.macic_kotnik.ecs.systems.RenderingSystem;
 
@@ -66,7 +67,8 @@ public class GameScreen implements Screen
         debug = new ShapeRenderer();
 
         engine.addSystem(new RenderingSystem(batch));
-        engine.addSystem(new GridSystem(engine,GameConfig.WIDTH/4.5f, GameConfig.HEIGHT/9f, factory, viewport));
+        engine.addSystem(new GridSystem(engine,GameConfig.WIDTH/4.5f, GameConfig.HEIGHT/9f, factory));
+        engine.addSystem(new CellClickDetectionSystem(viewport, factory, engine));
     }
 
     @Override

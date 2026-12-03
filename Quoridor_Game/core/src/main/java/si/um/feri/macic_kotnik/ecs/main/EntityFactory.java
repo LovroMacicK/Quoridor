@@ -92,8 +92,43 @@ public class EntityFactory
         collider.collider = new Rectangle();
         collider.collider.set(position.x, position.y, dimension.width, dimension.height);
 
+        WallHoldingComponent wall = engine.createComponent(WallHoldingComponent.class);
+        wall.wall = new Entity();
+
         ZOrderComponent zOrder = engine.createComponent(ZOrderComponent.class);
         zOrder.order = 0;
+
+        GapComponent gap = engine.createComponent(GapComponent.class);
+
+        Entity entity = new Entity();
+        entity.add(position);
+        entity.add(collider);
+        entity.add(dimension);
+        entity.add(wall);
+        entity.add(zOrder);
+        entity.add(gap);
+        return entity;
+    }
+
+    public Entity createWallHorizontal(float x, float y, float width, float height)
+    {
+        TextureComponent texture = engine.createComponent(TextureComponent.class);
+        texture.texture = textureAtlas.findRegion(RegionNames.SLOT);
+
+        DimensionComponent dimension = engine.createComponent(DimensionComponent.class);
+        dimension.height = height;
+        dimension.width = width;
+
+        PositionComponent position = engine.createComponent(PositionComponent.class);
+        position.x = x;
+        position.y = y;
+
+        CollisionComponent collider = engine.createComponent(CollisionComponent.class);
+        collider.collider = new Rectangle();
+        collider.collider.set(position.x, position.y, dimension.width, dimension.height);
+
+        ZOrderComponent zOrder = engine.createComponent(ZOrderComponent.class);
+        zOrder.order = 10;
 
         GapComponent gap = engine.createComponent(GapComponent.class);
 

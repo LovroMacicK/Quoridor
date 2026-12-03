@@ -1,0 +1,61 @@
+game.png
+size: 2048, 2048
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+Background
+  rotate: false
+  xy: 2, 80
+  size: 1448, 1086
+  orig: 1448, 1086
+  offset: 0, 0
+  index: -1
+Barrel
+  rotate: false
+  xy: 2, 46
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+Boat
+  rotate: false
+  xy: 1452, 1134
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+Coin
+  rotate: false
+  xy: 2, 12
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+Plank
+  rotate: false
+  xy: 36, 46
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+wake_drop
+  rotate: false
+  xy: 2, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+wake_foam
+  rotate: false
+  xy: 1486, 1158
+  size: 16, 8
+  orig: 16, 8
+  offset: 0, 0
+  index: -1
+wood_chip
+  rotate: false
+  xy: 1452, 1116
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1

@@ -13,6 +13,7 @@ public final class Mappers
     public static final ComponentMapper<CollisionComponent> COLLISION = ComponentMapper.getFor(CollisionComponent.class);
     public static final ComponentMapper<PositionComponent> POSITION = ComponentMapper.getFor(PositionComponent.class);
     public static final ComponentMapper<TextureComponent> TEXTURE = ComponentMapper.getFor(TextureComponent.class);
+    public static final ComponentMapper<WallHoldingComponent> WALL_HOLDING = ComponentMapper.getFor(WallHoldingComponent.class);
     public static final ComponentMapper<ZOrderComponent> Z_ORDER = ComponentMapper.getFor(ZOrderComponent.class);
 
 
